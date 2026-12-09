@@ -1,0 +1,6 @@
+# runtime state and local config never belong in git
+config.json
+*.env
+.env*
+__pycache__/
+.venv/

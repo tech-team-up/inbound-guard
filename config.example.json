@@ -1,0 +1,14 @@
+{
+  "state_dir": "~/.local/state/inbound-guard",
+  "backend": "openai",
+  "base_url": "https://api.openai.com/v1",
+  "model": "your-model-name",
+  "api_key_env": "OPENAI_API_KEY",
+  "timeout": 180,
+  "max_chars": 150000,
+  "owner_names": ["Sam"],
+  "private_patterns": [
+    "\\b12\\s+Example\\s+Street\\b",
+    "07700\\s?900\\s?123"
+  ]
+}
